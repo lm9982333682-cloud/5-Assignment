@@ -20,8 +20,8 @@ const Header = () => {
 
 
     return (
-        <header className="border-b border-gray-200">
-            <div className="max-w-350 mx-auto px-6 py-6 flex items-center justify-between">
+        <header className="border-b sticky bg-white z-50 shadow top-0 border-gray-200">
+            <div className="max-w-350 mx-auto px-6 py-3 flex items-center justify-between">
                 {/* Logo */}
                 <div className="flex items-center gap-4">
                     <div className="flex items-center gap-3">
@@ -51,7 +51,7 @@ const Header = () => {
                     </nav>
 
                     {/* Button */}
-                    <button className="border cursor-pointer transition-all  border-black lg:px-8 px-4  lg:py-3 py-2 rounded-full lg:text-lg lg:text-md hover:bg-black hover:text-white duration-500">
+                    <button className="border cursor-pointer transition-all  border-black lg:px-6 px-4   py-2 rounded-full lg:text-lg lg:text-md hover:bg-black hover:text-white duration-500">
                         Get in Touch
                     </button>
                 </div>
